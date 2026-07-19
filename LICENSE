@@ -1,0 +1,24 @@
+PROPRIETARY AND SOURCE-AVAILABLE LICENSE
+
+Copyright (c) 2026 [Ricardo Santos Roque]
+All rights reserved.
+
+This software and its associated documentation (the "Software") are intellectual 
+property of the Copyright Holder. 
+
+TERMS AND CONDITIONS FOR VISUAL REVIEW AND NON-COMMERCIAL USE:
+
+1. Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this Software, to VISUALLY REVIEW, READ, AND STUDY the architectural concepts,
+   diagrams, and code source for educational and evaluation purposes only.
+2. YOU ARE STRICTLY PROHIBITED FROM:
+   a) Modifying, adapting, translating, or creating derivative works based upon the Software.
+   b) Distributing, sublicensing, leasing, or transferring the Software to any third party.
+   c) Using the Software, its logic, or its architectural blueprints in any commercial, 
+      production, or corporate environment.
+3. Any desire to modify, scale, deploy, or commercially exploit this architecture 
+   requires the express written consent and a commercial agreement with the Copyright Holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES 
+OR OTHER LIABILITY.
